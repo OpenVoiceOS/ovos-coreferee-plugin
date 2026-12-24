@@ -38,7 +38,7 @@ The name in `mycroft.conf` is the entry point name `ovos-utterance-coreferee-nor
 
 The plugin loads the models when OpenVoiceOS loads it. See [Models](models.md) for the error when a model is missing.
 
-An utterance that ends with the pronoun `I`, without punctuation, raises an error in the plugin. `where am I` is an example. The plugin manager logs `ovos-coreferee-normalizer transform exception` and keeps the utterances as they were before this plugin.
+An utterance that ends with the pronoun `I`, without punctuation, raises an error in the plugin. `where am I` is an example. OpenVoiceOS logs `ovos-coreferee-normalizer transform exception` and keeps the utterances as they were before this plugin.
 
 ---
 [← Prev](coreference.md) · [Home](index.md) · [Next →](triples.md)

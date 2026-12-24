@@ -36,7 +36,7 @@ Add the transformer to `mycroft.conf`, then restart OpenVoiceOS.
 }
 ```
 
-The plugin reads no configuration key. The plugin manager skips the plugin when the block holds `"active": false`.
+The plugin reads no configuration key. OpenVoiceOS skips the plugin when the block holds `"active": false`.
 
 The package registers three classes.
 
