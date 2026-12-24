@@ -32,7 +32,7 @@ The plugin does not read a priority from the configuration. The order depends on
 - `ovos-core` 2.5.5a1 and earlier, which includes 2.1.1, runs a higher priority number first. This plugin then runs late.
 - `ovos-core` 2.5.5a2 and later runs a lower number first. This plugin then runs early. An `order` list in `utterance_transformers` overrides the priorities.
 
-The name in `mycroft.conf` is the entry point name `ovos-utterance-coreferee-normalizer`. The log messages about loading use the entry point name. The log messages about a transform use the `name` attribute. Prereleases of `ovos-plugin-manager` from 2.11.0a1 also add the `name` attribute to the `utterance_transformer_ids` list in the message context, when `ovos-core` 2.5.5a2 or later runs the plugin.
+The name in `mycroft.conf` is the entry point name `ovos-utterance-coreferee-normalizer`. The log messages about loading use the entry point name. The log messages about a transform use the `name` attribute. Prereleases of `ovos-plugin-manager` from 2.11.0a1 also add the `name` attribute to the `utterance_transformer_ids` list in the message context. This applies when `ovos-core` 2.5.5a2 or later runs the plugin.
 
 ## Load and errors
 
