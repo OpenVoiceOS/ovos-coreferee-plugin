@@ -6,6 +6,7 @@
 
 **Merged pull requests:**
 
+- docs: rewrite the README and add a docs folder [\#9](https://github.com/OpenVoiceOS/ovos-coreferee-plugin/pull/9) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 - ci: call the Build Tests workflow in OpenVoiceOS, not TigreGotico [\#8](https://github.com/OpenVoiceOS/ovos-coreferee-plugin/pull/8) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 - build: pyproject.toml only, and the plugin-manager floor with it [\#7](https://github.com/OpenVoiceOS/ovos-coreferee-plugin/pull/7) ([openvoiceos-bot](https://github.com/openvoiceos-bot))
 
